@@ -124,8 +124,7 @@ I'm developing my open-source contribution skills through real bug investigation
   <a href="https://github.com/Prithic"><img src="https://skillicons.dev/icons?i=github" width="42" height="42" alt="GitHub" /></a>
   <a href="https://linkedin.com/in/prithic-p"><img src="https://skillicons.dev/icons?i=linkedin" width="42" height="42" alt="LinkedIn" /></a>
   <a href="https://x.com/prithic2007"><img src="https://skillicons.dev/icons?i=twitter" width="42" height="42" alt="X / Twitter" /></a>
-  <a href="https://dev.to/prithic"><img src="https://skillicons.dev/icons?i=devto" width="42" height="42" alt="Dev.to" /></a>
-  <a href="https://hashnode.com/@prithic"><img src="https://skillicons.dev/icons?i=hashnode" width="42" height="42" alt="Hashnode" /></a>
+  <a href="https://dev.to/prithic_p"><img src="https://skillicons.dev/icons?i=devto" width="42" height="42" alt="Dev.to" /></a>
   <a href="mailto:prithicprithic2000@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="42" height="42" alt="Email" /></a>
 </p>
 
